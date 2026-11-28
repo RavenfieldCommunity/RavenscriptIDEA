@@ -3,6 +3,10 @@
 ---*Ravenfield Type*  **static**
 ---[RS Docs](http://ravenfieldgame.com/ravenscript/api/GameResult.html)
 ---@class GameResult
+---**Const**
+---
+---Returns true if a game result is available. This value is set to false every time a campaign is started or loaded
+---@field hasResult bool
 GameResult = {
 	---Ends the game with the currently set result.
 	EndGame = function() end,
@@ -27,6 +31,4 @@ GameResult = {
 	---Sets winning team for game modes that do not support conquest armies
 	---@param winningTeam Team
 	SetStandardVictory = function(winningTeam) end,
-	---@param team Team
-	SetWinningTeam = function(team) end,
 }

@@ -8,6 +8,7 @@
 ---@operator call:SoundBank
 ---@field audioSource AudioSource
 ---@field clips AudioClip[]
+---@field clipVolume float
 ---**Const**
 ---@field gameObject GameObject
 ---**Const**

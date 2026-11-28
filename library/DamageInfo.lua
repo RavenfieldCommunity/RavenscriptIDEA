@@ -13,6 +13,7 @@
 ---@field healthDamage float
 ---@field impactForce Vector3
 ---@field isCriticalHit bool
+---@field isKick bool
 ---@field isPiercing bool
 ---**Const**
 ---@field isPlayerSource bool

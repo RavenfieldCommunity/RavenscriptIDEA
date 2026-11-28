@@ -15,6 +15,7 @@
 ---This property is deprecated. Use `onActorDiedInfo` instead!
 ---
 ---Callback: callback(Actor actor, Actor killer, bool isSilentKill)
+---@deprecated
 ---@field onActorDied ScriptEvent
 ---Invoked when an actor dies. Silent kills should typically not count towards team score. Example of silent kill: When the player takes over a bot, the bot actor is silently killed.
 ---
@@ -47,6 +48,7 @@
 ---This property is deprecated. Use `onExplosionInfo` instead!
 ---
 ---Callback: callback(Vector3 position, float range, Actor source)
+---@deprecated
 ---@field onExplosion ScriptEvent
 ---Invoked when an explosion goes off.
 ---
@@ -70,6 +72,10 @@
 ---
 ---Callback: callback(Vehicle vehicle, float amount)
 ---@field onPlayerRepairedVehicle ScriptEvent
+---Invoked when a projectile hits an actor.
+---
+---Callback: callback(Projectile projectile, Actor hitActor)
+---@field onProjectileHitActor ScriptEvent
 ---Invoked when a projectile is spawned.
 ---
 ---Callback: callback(Projectile p)

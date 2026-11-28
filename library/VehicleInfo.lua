@@ -8,6 +8,9 @@
 ---@field name string
 VehicleInfo = {
 	---**static**
+	---@param prefabName string
+	FromName = function (prefabName) end,
+	---**static**
 	---@return VehicleInfo
 	---@param prefab GameObject
 	GetFromPrefab = function(prefab) end,

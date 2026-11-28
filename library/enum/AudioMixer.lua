@@ -21,4 +21,6 @@ AudioMixer = {
 	Music = 7,
 	---Music sting mixer with separate volume=0, Ignores time pitch.
 	MusicSting = 8,
+	---Ingame mix child, Ducked by first person. Reduced volume when in enclosed seat. Lower volume than pure world audio, suitable for ambient sounds.
+	Ambience = 9
 }

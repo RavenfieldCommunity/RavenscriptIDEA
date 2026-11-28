@@ -17,12 +17,8 @@
 ---**Const**
 ---@field TALON_SKIN_NAME string
 ActorSkin = {
-	---@return ActorSkin
-	Clone = function() end,
 	---**static**
-	---@param MeshSkinalt0 MeshSkin
-	---@param MeshSkinalt1? MeshSkin
-	---@param MeshSkinfallback MeshSkin
-	---@return MeshSkin
-	ResolveFirstValidMeshSkin = function(MeshSkinalt0, MeshSkinalt1, MeshSkinfallback) end,
+	---@return ActorSkin
+	---@param name string
+	FromName = function (name) end
 }

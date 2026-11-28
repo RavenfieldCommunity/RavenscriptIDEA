@@ -8,6 +8,10 @@
 ---**Const**
 ---@field isActive bool
 ---**Const**
+---
+---Returns true when entering the lobby scene for the first time You can check this flag before running campaign initialization code
+---@field isFirstTimeStart bool
+---**Const**
 ---@field name string
 ---**Const**
 ---@field saveData SaveData
