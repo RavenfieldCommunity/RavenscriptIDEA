@@ -20,5 +20,5 @@ ActorSkin = {
 	---**static**
 	---@return ActorSkin
 	---@param name string
-	FromName = function (name) end
+	FromName = function(name) end,
 }
