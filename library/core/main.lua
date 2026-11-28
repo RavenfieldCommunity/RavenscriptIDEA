@@ -1,10 +1,12 @@
 ---@meta Ravenscript
 
----🎉You're succeed in enabling RSIDEA with Update 9 (Released on Jun, 2026). Latest release is:
+---🎉You're succeed in enabling RSIDEA with Update 10 (Released on Nov, 2026). Latest release is:
 ---
 ---![Release](https://img.shields.io/github/v/release/RavenfieldCommunity/RavenscriptIDEA?style=flat-square&label=Latest%20release)
 ---
 ---To get update, please open [addon manager](command:lua.addon_manager.open) and wait for fetching update (if `Update` button is appeared, cilck it too).
+---
+--- ***AND ATTENTION, RSIDEA is now available on LuaRocks with extended `behaviour()` action! Check [Github](https://github.com/LuaLS/luarocks-build-addon#usage-for-end-users) for setup in editor***
 ---
 --- ------
 ---
